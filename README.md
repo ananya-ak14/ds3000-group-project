@@ -16,5 +16,10 @@ This project examines the relationship between healthcare expenditure per capita
 ## Data
 The datasets were obtained from the World Bank and include healthcare expenditure per capita, life expectancy, and country income classifications. After preprocessing, the final dataset included 192 countries.
 
+## Data Source
+World Bank Open Data: https://data.worldbank.org/
+
+World Bank Country and Lending Groups:
+https://datahelpdesk.worldbank.org/knowledgebase/topics/125589
 
 
