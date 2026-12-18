@@ -1,0 +1,193 @@
+country,income_level,health_spending,life_expectancy,log_spending
+United States,High income,12080.0,76.3,4.082066934285113
+Switzerland,High income,11198.0,83.8,4.049140463158965
+Liechtenstein,High income,10912.0,84.4,4.037904357312404
+Norway,High income,9163.0,83.2,3.9620376865650124
+Monaco,High income,8225.0,85.1,3.915135906622012
+Luxembourg,High income,7633.0,82.6,3.882695262381597
+Denmark,High income,7430.0,81.4,3.870988813760575
+Australia,High income,7092.0,83.3,3.85076872692888
+Sweden,High income,6894.0,83.1,3.838471279071929
+Ireland,High income,6754.0,82.3,3.8295610562993927
+Iceland,High income,6722.0,83.2,3.8274985081334587
+Netherlands,High income,6719.0,81.3,3.827304641089735
+Germany,High income,6654.0,80.8,3.8230827965328036
+Austria,High income,6554.0,81.2,3.816506437046357
+Canada,High income,6511.0,81.5,3.8136476953468965
+Belgium,High income,5847.0,81.8,3.766933093837284
+United Kingdom,High income,5645.0,80.6,3.7516639462609866
+France,High income,5365.0,82.3,3.72956972630197
+Finland,High income,5262.0,81.9,3.721150843749684
+Japan,High income,4844.0,84.4,3.6852041344710145
+New Zealand,High income,4749.0,82.2,3.6766021695820186
+Israel,High income,4294.0,82.5,3.63286204010023
+Singapore,High income,4051.0,83.1,3.607562243183588
+San Marino,High income,4033.0,83.5,3.605628222007619
+Andorra,High income,3668.0,82.3,3.5644293269979834
+Malta,High income,3641.0,82.3,3.561220678933944
+Italy,High income,3415.0,82.6,3.5333907080175515
+Spain,High income,3189.0,83.2,3.5036545192429593
+"Korea, Rep.",High income,3126.0,83.5,3.494988973683168
+Cyprus,High income,2948.0,80.6,3.469527479187014
+Slovenia,High income,2780.0,80.7,3.444044795918076
+Portugal,High income,2764.0,81.4,3.441538038702161
+Czechia,High income,2538.0,77.2,3.404491617758686
+United Arab Emirates,High income,2250.0,79.1,3.3521825181113627
+Estonia,High income,2091.0,76.9,3.3203540328176717
+"Bahamas, The",High income,1946.0,70.8,3.289142835932333
+Palau,High income,1931.0,68.6,3.285782273779395
+Latvia,High income,1898.0,73.0,3.278296208091274
+Qatar,High income,1847.0,81.1,3.2664668954402414
+Greece,High income,1846.0,80.1,3.266231696689893
+Lithuania,High income,1844.0,74.0,3.2657609167176105
+Kuwait,High income,1829.0,78.7,3.262213705476417
+Slovak Republic,High income,1685.0,74.6,3.2265999052073573
+Saudi Arabia,High income,1655.0,77.1,3.2187979981117376
+Naoero,High income,1636.0,61.3,3.2137832993353044
+Uruguay,High income,1595.0,75.4,3.2027606873931997
+Chile,High income,1577.0,78.9,3.197831693328903
+Croatia,High income,1424.0,76.4,3.1535099893008374
+Panama,High income,1417.0,77.0,3.1513698502474603
+Hungary,High income,1393.0,74.1,3.1439511164239633
+Barbados,High income,1391.0,76.6,3.143327129992046
+Poland,High income,1183.0,75.4,3.0729847446279304
+Argentina,Upper middle income,1182.0,73.9,3.0726174765452368
+Bahrain,High income,1177.0,78.1,3.0707764628434346
+Trinidad and Tobago,High income,1171.0,71.1,3.068556895072363
+St. Kitts and Nevis,High income,1133.0,69.3,3.0542299098633974
+Tuvalu,Upper middle income,1122.0,65.8,3.0499928569201424
+Bulgaria,High income,1109.0,71.2,3.04493154614916
+Montenegro,Upper middle income,1024.0,73.8,3.010299956639812
+Costa Rica,High income,977.0,78.0,2.989894563718773
+Romania,High income,963.0,72.8,2.9836262871245345
+Maldives,Upper middle income,901.0,78.1,2.954724790979063
+Serbia,Upper middle income,889.0,72.8,2.9489017609702137
+Russian Federation,High income,882.0,69.9,2.94546858513182
+Oman,High income,843.0,76.0,2.9258275746247424
+Antigua and Barbuda,High income,835.0,77.2,2.921686475483602
+Marshall Islands,Upper middle income,782.0,65.4,2.893206753059848
+Brazil,Upper middle income,768.0,73.0,2.885361220031512
+Bosnia and Herzegovina,Upper middle income,697.0,74.6,2.8432327780980096
+China,Upper middle income,670.0,78.1,2.8260748027008264
+Brunei Darussalam,High income,666.0,74.9,2.823474229170301
+St. Lucia,Upper middle income,655.0,69.1,2.816241299991783
+North Macedonia,Upper middle income,637.0,73.2,2.8041394323353503
+Seychelles,High income,630.0,73.4,2.7993405494535817
+Mexico,Upper middle income,606.0,69.8,2.782472624166286
+Armenia,Upper middle income,596.0,72.3,2.7752462597402365
+Mauritius,Upper middle income,594.0,73.7,2.7737864449811935
+South Africa,Upper middle income,593.0,62.0,2.7730546933642626
+Colombia,Upper middle income,569.0,72.7,2.7551122663950713
+Georgia,Upper middle income,524.0,71.6,2.7193312869837265
+Dominica,Upper middle income,521.0,69.8,2.7168377232995247
+Grenada,Upper middle income,508.0,74.5,2.7058637122839193
+Ecuador,Upper middle income,508.0,72.7,2.7058637122839193
+Botswana,Upper middle income,492.0,63.3,2.6919651027673606
+Belarus,Upper middle income,484.0,72.1,2.6848453616444123
+Paraguay,Upper middle income,480.0,68.1,2.681241237375587
+Malaysia,Upper middle income,477.0,73.9,2.678518379040114
+Turkmenistan,Upper middle income,472.0,69.4,2.673941998634088
+El Salvador,Upper middle income,470.0,69.9,2.6720978579357175
+Albania,Upper middle income,466.0,76.8,2.66838591669
+Guyana,High income,458.0,64.3,2.660865478003869
+Peru,Upper middle income,455.0,71.6,2.6580113966571126
+St. Vincent and the Grenadines,Upper middle income,455.0,69.1,2.6580113966571126
+Namibia,Lower middle income,450.0,60.8,2.6532125137753435
+Dominican Republic,Upper middle income,434.0,71.8,2.637489729512511
+Turkiye,Upper middle income,431.0,75.7,2.6344772701607315
+Jamaica,Upper middle income,413.0,69.1,2.615950051656401
+Moldova,Upper middle income,404.0,69.0,2.606381365110605
+"Micronesia, Fed. Sts.",Upper middle income,399.0,66.2,2.6009728956867484
+Kazakhstan,Upper middle income,392.0,70.1,2.593286067020457
+Ukraine,Upper middle income,370.0,71.6,2.568201724066995
+West Bank and Gaza,Lower middle income,364.0,73.9,2.561101383649056
+Thailand,Upper middle income,364.0,77.6,2.561101383649056
+Guatemala,Upper middle income,362.0,67.9,2.558708570533166
+Tonga,Upper middle income,349.0,72.1,2.5428254269591797
+Fiji,Upper middle income,332.0,64.9,2.5211380837040362
+Mongolia,Upper middle income,330.0,71.6,2.5185139398778875
+Jordan,Upper middle income,322.0,74.2,2.507855871695831
+Belize,Upper middle income,309.0,70.9,2.4899584794248346
+Libya,Upper middle income,299.0,72.1,2.4756711883244296
+Eswatini,Lower middle income,298.0,58.2,2.4742162640762553
+Samoa,Upper middle income,286.0,71.1,2.456366033129043
+Tunisia,Lower middle income,285.0,72.9,2.45484486000851
+Bolivia,Lower middle income,276.0,61.4,2.4409090820652177
+Suriname,Upper middle income,270.0,68.9,2.4313637641589874
+Kiribati,Lower middle income,263.0,64.1,2.419955748489758
+Cabo Verde,Upper middle income,262.0,74.4,2.4183012913197452
+Honduras,Lower middle income,254.0,69.5,2.404833716619938
+Iraq,Upper middle income,252.0,70.7,2.401400540781544
+Azerbaijan,Upper middle income,251.0,71.0,2.399673721481038
+Equatorial Guinea,Upper middle income,244.0,62.4,2.3873898263387296
+Gabon,Upper middle income,228.0,67.1,2.357934847000454
+Morocco,Lower middle income,210.0,73.4,2.322219294733919
+Algeria,Upper middle income,209.0,75.2,2.320146286111054
+Philippines,Upper middle income,208.0,66.7,2.3180633349627615
+Nicaragua,Lower middle income,204.0,70.5,2.3096301674258988
+Sri Lanka,Upper middle income,203.0,76.3,2.307496037913213
+"Iran, Islamic Rep.",Upper middle income,197.0,73.8,2.294466226161593
+Lebanon,Lower middle income,190.0,73.6,2.278753600952829
+Sao Tome and Principe,Lower middle income,187.0,68.0,2.271841606536499
+"Egypt, Arab Rep.",Lower middle income,177.0,69.0,2.2479732663618064
+Viet Nam,Upper middle income,168.0,74.1,2.225309281725863
+"Venezuela, RB",Lower middle income,162.0,71.5,2.2095150145426308
+Bhutan,Lower middle income,161.0,72.4,2.2068258760318495
+Indonesia,Upper middle income,159.0,67.5,2.2013971243204513
+Uzbekistan,Lower middle income,156.0,71.7,2.1931245983544616
+Vanuatu,Lower middle income,143.0,70.0,2.155336037465062
+Cambodia,Lower middle income,137.0,69.3,2.1367205671564067
+Timor-Leste,Lower middle income,132.0,66.2,2.12057393120585
+Lesotho,Lower middle income,116.0,54.2,2.0644579892269186
+Comoros,Lower middle income,101.0,65.2,2.0043213737826426
+Solomon Islands,Lower middle income,99.0,68.9,1.99563519459755
+Myanmar,Lower middle income,97.0,65.6,1.9867717342662448
+Ghana,Lower middle income,94.0,64.3,1.9731278535996986
+Kenya,Lower middle income,94.0,61.2,1.9731278535996986
+Cote d'Ivoire,Lower middle income,92.0,60.3,1.9637878273455553
+Liberia,Low income,89.0,61.2,1.9493900066449128
+Djibouti,Lower middle income,87.0,63.8,1.9395192526186185
+Afghanistan,Low income,82.0,60.4,1.9138138523837167
+Nigeria,Lower middle income,82.0,53.5,1.9138138523837167
+"Congo, Rep.",Lower middle income,79.0,64.2,1.8976270912904414
+India,Lower middle income,76.0,67.3,1.8808135922807914
+Tajikistan,Lower middle income,75.0,69.6,1.8750612633917
+Zambia,Lower middle income,75.0,62.4,1.8750612633917
+Mauritania,Lower middle income,74.0,66.8,1.8692317197309762
+Cameroon,Lower middle income,73.0,61.1,1.863322860120456
+Kyrgyz Republic,Lower middle income,73.0,71.9,1.863322860120456
+Senegal,Lower middle income,71.0,66.9,1.8512583487190752
+Guinea-Bissau,Low income,70.0,61.7,1.845098040014257
+Nepal,Lower middle income,69.0,68.4,1.8388490907372552
+Lao PDR,Lower middle income,69.0,67.8,1.8388490907372552
+Angola,Lower middle income,67.0,63.0,1.8260748027008264
+Burkina Faso,Low income,64.0,60.0,1.806179973983887
+Papua New Guinea,Lower middle income,61.0,64.4,1.7853298350107671
+Zimbabwe,Lower middle income,61.0,60.1,1.7853298350107671
+Haiti,Lower middle income,60.0,62.6,1.7781512503836436
+Bangladesh,Lower middle income,56.0,71.1,1.7481880270062005
+Syrian Arab Republic,Low income,53.0,72.4,1.7242758696007892
+Togo,Lower middle income,53.0,61.3,1.7242758696007892
+Rwanda,Low income,52.0,66.8,1.7160033436347992
+Uganda,Low income,51.0,66.4,1.7075701760979363
+"Yemen, Rep.",Low income,49.0,66.0,1.6901960800285136
+Central African Republic,Low income,46.0,40.3,1.662757831681574
+Malawi,Low income,46.0,64.8,1.662757831681574
+Sierra Leone,Low income,45.0,60.3,1.6532125137753437
+Guinea,Lower middle income,44.0,59.4,1.6434526764861874
+Mozambique,Low income,44.0,60.3,1.6434526764861874
+Pakistan,Lower middle income,43.0,65.8,1.6334684555795866
+Tanzania,Lower middle income,38.0,66.1,1.5797835966168101
+Chad,Low income,38.0,53.1,1.5797835966168101
+Benin,Lower middle income,38.0,59.6,1.5797835966168101
+South Sudan,Low income,35.0,57.0,1.5440680443502757
+Niger,Low income,35.0,59.5,1.5440680443502757
+Mali,Low income,31.0,59.1,1.4913616938342726
+"Gambia, The",Low income,30.0,63.8,1.4771212547196624
+Eritrea,Low income,28.0,66.9,1.4471580313422192
+Ethiopia,Low income,26.0,65.3,1.414973347970818
+Burundi,Low income,23.0,62.1,1.3617278360175928
+"Congo, Dem. Rep.",Low income,22.0,60.0,1.3424226808222062
+Sudan,Low income,22.0,64.5,1.3424226808222062
+Madagascar,Low income,17.0,62.5,1.2304489213782739
+"Somalia, Fed. Rep.",Low income,15.0,55.7,1.1760912590556813
